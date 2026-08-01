@@ -1,0 +1,9 @@
+{
+    "name": "billing/throw-away",
+    "description": "Throw-away package to test Packagist vendor availability for `billing`.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4"
+    }
+}
